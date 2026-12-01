@@ -2672,7 +2672,7 @@
 				{
 					"id": "public-documents",
 					"title": "Provide a publicly visible sustainability and/or ethical policy statement",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Make responsible product decisions](https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Implement practices around ethics, sustainability, and responsible data use](https://www.w3.org/TR/web-sustainability-guidelines/#implement-practices-around-ethics-sustainability-and-responsible-data-use).",
 					"description": [
 						{
 							"1": "Ensure that the product or service in question has the documentation to back up any claims relating to both ethical policy decisions and sustainability both offline and digitally relating to its practices. This can include anything within the scope of PPP and provide coverage of compliance with relevant legislation, standards, and best practices.",
@@ -2705,7 +2705,7 @@
 				{
 					"id": "achievements-and-compliance",
 					"title": "Provide details of any beyond-the-scope sustainability features",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Make responsible product decisions](https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Implement practices around ethics, sustainability, and responsible data use](https://www.w3.org/TR/web-sustainability-guidelines/#implement-practices-around-ethics-sustainability-and-responsible-data-use).",
 					"description": [
 						{
 							"1": "Provide a mechanism within a sustainability statement to identify actions that a product or service may have undertaken that go beyond WSG to become sustainable. These may include work from other specifications, supplementary materials to WSG, or third-party tooling that has been created by the organization to improve sustainability.",

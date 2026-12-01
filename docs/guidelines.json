@@ -1,7 +1,7 @@
 {
 	"title": "Web Sustainability Guidelines",
 	"edition": "Group Note Draft",
-	"lastModified": "2026-08-04",
+	"lastModified": "2026-12-01",
 	"category": [
 		{
 			"id": "1",
@@ -1359,7 +1359,7 @@
 							"Performance": "Performing user testing allows you to retain focus on goal and maintain good performance without unnecessary complexity."
 						}
 					],
-					"tags": ["Accessibility", "Education", "Governance", "Ideation", "KPIs", "Research", "Social Equity", "Strategy", "UI", "Usability"]
+					"tags": ["Accessibility", "Education", "Governance", "Ideation", "KPIs", "Privacy", "Research", "Social Equity", "Strategy", "UI", "Usability"]
 				},
 				{
 					"id": "provide-cross-platform-compatibility-support",
@@ -1736,9 +1736,9 @@
 					"tags": ["Accessibility", "CSS", "JavaScript", "Patterns", "Performance"]
 				},
 				{
-					"id": "treat-third-parties-the-same-as-first-parties",
-					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties",
-					"guideline": "Treat third parties the same as first parties",
+					"id": "give-third-party-sustainability-impacts-equal-consideration",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration",
+					"guideline": "Give third-party sustainability impacts equal consideration",
 					"subheading": "Minimize and carefully manage third-party services by using lightweight, user-controlled integrations that are loaded only when needed.",
 					"criteria": [
 						{
@@ -2400,7 +2400,7 @@
 							"Privacy": "Allowing script-free users to easily access your content can protect the privacy of users with increased privacy needs."
 						}
 					],
-					"example": "const audio = document.querySelector(\"audio\");\r\n\/\/ Handle page visibility change:\r\n\/\/ - If the page is hidden, pause the video\r\n\/\/ - If the page is shown, play the video\r\ndocument.addEventListener(\"visibilitychange\", () => {\r\nif (document.hidden) {\r\n\taudio.pause();\r\n} else {\r\n\taudio.play();\r\n}\r\n});",
+					"example": "const audio = document.querySelector(\"audio\");\nlet wasPlaying = false;\n\n// Handle page visibility change:\n// - If the page is hidden, remember whether audio was playing and pause it\n// - If the page is shown, resume audio only if it was previously playing\ndocument.addEventListener(\"visibilitychange\", () => {\n  if (document.hidden) {\n    wasPlaying = !audio.paused;\n    audio.pause();\n  } else if (wasPlaying) {\n    wasPlaying = false;\n    audio.play();\n  }\n});",
 					"tags": ["Accessibility", "JavaScript", "Privacy", "Security"]
 				},
 				{
@@ -2788,7 +2788,7 @@
 							"Performance": "Holding the data locally rather than remotely eliminates the need to wait for additional requests to process the query. Relational databases and other specialist data stores are usually heavily optimized for data filtering and retrieval. Performing transformations at this level of the application reduces processing time and delivers responses faster."
 						}
 					],
-					"example": "$value = get_post_meta( int $post_id, string $key = '', bool $single = false ): mixed",
+					"example": "// Retrieve all metadata for a post in one call\n$metadata = get_post_meta( $post_id );\n\n// Access individual values\n$title = $metadata['custom_title'][0] ?? '';\n$description = $metadata['custom_description'][0] ?? '';",
 					"tags": ["Networking", "Performance"]
 				}
 			]
@@ -3128,7 +3128,7 @@
 							"Social Equity": "Optimizing browser caching often enables users to view content when their network connection has failed or when they must use a low quality network."
 						}
 					],
-					"example": "<IfModule mod_expires.c>\r\n\tExpiresActive on\r\n\t# Default: Fallback\r\n\tExpiresDefault                                      \"access plus 1 year\"\r\n\t# Specific: Assets\r\n\tExpiresByType image\/x-icon                          \"access plus 1 week\"\r\n\tExpiresByType application\/rss+xml                   \"access plus 1 hour\"\r\n\tExpiresByType application\/json                      \"access\"\r\n<\/IfModule>",
+					"example": "<IfModule mod_expires.c>\n    ExpiresActive on\n\n    # Specific: Assets\n    ExpiresByType image/x-icon \"access plus 1 week\"\n    ExpiresByType application/rss+xml \"access plus 1 hour\"\n    ExpiresByType application/json \"access\"\n</IfModule>",
 					"tags": ["Accessibility", "Assets", "HTML", "JavaScript", "Networking", "Performance", "Security", "Software"]
 				},
 				{
@@ -3728,7 +3728,7 @@
 					"criteria": [
 						{
 							"title": "Lowest requirements",
-							"description": "Select infrastructure that meets your requirements and customer agreements without unnecessary over-provisioning. Provision capacity based on expected demand, with allowances for exceptional and hostile demand, while simultaneously ensuring all availability, recovery, security, and resilience requirements can be met.",
+							"description": "Select infrastructure that meets your requirements and customer agreements without unnecessary over-provisioning. Provision capacity based on expected demand, with allowances for exceptional and hostile demand, while simultaneously ensuring all availability, recovery, security, and resilience requirements can be met. Where appropriate, use autoscaling to adjust infrastructure capacity in response to changing demand.",
 							"resources": [
 								{
 									"AWS WAF - SUS02-BP02 - Align SLAs with sustainability goals": "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sus_sus_user_a3.html",
@@ -3866,9 +3866,9 @@
 			"shortName": "Business and Product",
 			"guidelines": [
 				{
-					"id": "have-an-ethical-and-sustainable-product-strategy",
-					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#have-an-ethical-and-sustainable-product-strategy",
-					"guideline": "Have an ethical and sustainable product strategy",
+					"id": "make-responsible-product-decisions",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions",
+					"guideline": "Make responsible product decisions",
 					"subheading": "Implement organizational practices around ethics, sustainability, and responsible data use. Publish and maintain policies that demonstrate their implementation.",
 					"criteria": [
 						{
@@ -4014,7 +4014,7 @@
 					"criteria": [
 						{
 							"title": "Advocate for sustainability",
-							"description": "Assign clear responsibility for digital sustainability by appointing a sustainability lead with specific digital expertise and providing them with the resources, budget, tools, and time they need to achieve their stated goals. In some organizations, expanding this into a climate working group comprising motivated individuals can add further benefits.",
+							"description": "Assign clear responsibility for digital sustainability by appointing a sustainability lead with specific digital expertise and providing them with the resources, budget, tools, and time they need to achieve their stated goals. In some organizations, expanding this into a sustainability working group comprising motivated individuals can add further benefits.",
 							"resources": [
 								{
 									"Chief sustainability officer": "https://en.wikipedia.org/wiki/Chief_sustainability_officer",
@@ -4103,7 +4103,7 @@
 									"How to Facilitate More Sustainable Design Workshops": "https://www.mightybytes.com/insights/facilitate-sustainable-design-workshops/",
 									"How to Motivate People Toward Sustainability": "https://nbs.net/how-to-motivate-people-toward-sustainability/",
 									"Organize talks, raise awareness, and promote training": "https://climateproductleaders.org/playbook/use-your-influence/organize-talks-raise-awareness-and-promote-training",
-									"Set up a climate working group": "https://climateproductleaders.org/playbook/use-your-influence/set-up-a-climate-working-group",
+									"Set up a sustainability working group": "https://climateproductleaders.org/playbook/use-your-influence/set-up-a-climate-working-group",
 									"Sustainable Web Development Strategies Within An Organization": "https://www.smashingmagazine.com/2022/10/sustainable-web-development-strategies-organization/",
 									"United Nations SDGS - Goal 4 - Education": "https://sdgs.un.org/goals/goal4#targets_and_indicators",
 									"United Nations SDGS - Goal 8 - Economics & Work": "https://sdgs.un.org/goals/goal8#targets_and_indicators",
@@ -4178,7 +4178,7 @@
 							"Operations": "Publishing clear sustainability goals and sharing resources encourages organizational affected parties to examine their own current status quo and make their own progress."
 						}
 					],
-					"tags": ["Content", "Education", "Marketing", "Reporting"]
+					"tags": ["Accessibility", "Content", "Education", "Marketing", "Reporting"]
 				},
 				{
 					"id": "communicate-the-environmental-impact-of-user-choices",
@@ -4401,9 +4401,9 @@
 					"tags": ["Governance", "KPIs"]
 				},
 				{
-					"id": "support-mandatory-disclosures-and-reporting",
-					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting",
-					"guideline": "Support mandatory disclosures and reporting",
+					"id": "ensure-transparent-sustainability-reporting",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting",
+					"guideline": "Ensure transparent sustainability reporting",
 					"subheading": "Publish transparent, standards-aligned sustainability reports that track progress over time and clearly explain real impact reductions without misleading reporting.",
 					"criteria": [
 						{
@@ -4844,9 +4844,9 @@
 					"tags": ["Accessibility", "AI", "E-Waste", "Ideation", "Reporting", "Security", "Software"]
 				},
 				{
-					"id": "provide-a-supplier-standards-of-practice-document",
-					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#provide-a-supplier-standards-of-practice-document",
-					"guideline": "Provide a supplier standards of practice document",
+					"id": "work-with-suppliers-to-improve-sustainability",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#work-with-suppliers-to-improve-sustainability",
+					"guideline": "Work with suppliers to improve sustainability",
 					"subheading": "Select and work with suppliers based on sustainability principles, measure their impact, and transparently publish partnership outcomes.",
 					"criteria": [
 						{
@@ -5743,7 +5743,7 @@
 							"Social Equity": "By having a human or planetary budget, you can assign targets to improve services for impacted groups or those affected directly by your project."
 						}
 					],
-					"example": "[\r\n{\r\n\t\"resourceSizes\": [],\r\n\t\"timings\": [\r\n\t{\r\n\t\t\"metric\": \"largest-contentful-paint\",\r\n\t\t\"budget\": 2500\r\n\t},\r\n\t{\r\n\t\t\"metric\": \"max-potential-fid\",\r\n\t\t\"budget\": 100\r\n\t},\r\n\t{\r\n\t\t\"metric\": \"cumulative-layout-shift\",\r\n\t\t\"budget\": 0.1\r\n\t}\r\n\t]\r\n}\r\n]",
+					"example": "[\r\n{\r\n\t\"resourceSizes\": [],\r\n\t\"timings\": [\r\n\t{\r\n\t\t\"metric\": \"largest-contentful-paint\",\r\n\t\t\"budget\": 2500\r\n\t},\r\n\t{\r\n\t\t\"metric\": \"interaction-to-next-paint\",\r\n\t\t\"budget\": 200\r\n\t},\r\n\t{\r\n\t\t\"metric\": \"cumulative-layout-shift\",\r\n\t\t\"budget\": 0.1\r\n\t}\r\n\t]\r\n}\r\n]",
 					"tags": ["Accessibility", "Ideation", "KPIs", "Performance", "Research", "Usability"]
 				},
 				{

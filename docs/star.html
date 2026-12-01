@@ -1397,7 +1397,7 @@
 					<details> <!-- Determine and decision make upon third-party impacts -->
 						<summary id="assess-and-reduce">Determine and decision make upon third-party impacts</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties">Treat third parties the same as first parties</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration">Give third-party sustainability impacts equal consideration</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>First identify any third-party components within a website or application, then analyze that feature as if it were a first-party product or service (against WSG) for sustainability. If the product or service is determined to be highly impactful in a negative way, the third-party should be replaced or removed; otherwise, it can be optimized, or stay as-is.</p>
 						<p>As third-party components are hosted externally, machine testing these elements should involve isolating these components and testing them as separate from the product or service. This can be factored into any decision-making regarding inclusion as highly performant and sustainable third-party materials will ultimately be low impact (and the opposite is true for others).</p>
@@ -1422,7 +1422,7 @@
 					<details> <!-- Provide an import on interaction delay for third-party resources -->
 						<summary id="third-party-implementation">Provide an import on interaction delay for third-party resources</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties">Treat third parties the same as first parties</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration">Give third-party sustainability impacts equal consideration</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Provide a mechanism to delay third-party content from loading to the screen until the user has requested it. Because third-party content is sourced from outside the origin domain, the sustainability impacts of the third-party code are outside of the control of a project, and thus click-to-load delay screens using the import-on-interaction pattern is critical.</p>
 						<p>The pattern used to either switch in the third-party content or load it on-demand can be machine-identified and if common third-party library resources are identified as loading (or leaking) upon a visit, this can and should be flagged up as a failure of the success criteria in functioning upon the user request (as such external requests should be within the user control).</p>
@@ -1445,7 +1445,7 @@
 					<details> <!-- Ensure that content is delivered through the most sustainable pathway -->
 						<summary id="self-hosting">Ensure that content is delivered through the most sustainable pathway</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties">Treat third parties the same as first parties</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration">Give third-party sustainability impacts equal consideration</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Identify the location of website content and determine the most suitable pathway for it to be consumed sustainably. With the rise in content being hosted on third-party blogging platforms, there is a risk of significant content loss if the platform disappears and therefore a need for self-hosting exists (especially to maintain control of sustainability impacts).</p>
 						<p>For machine testability, identifying the source of the content is a key priority, then determining the impact of any third-party (the risk of content loss along with any sustainability impacts through WSG testing). Finally, this should be weighed up against the impact of self-hosting (and any potential negative consequences such as content moderation requirements that may occur).</p>
@@ -1470,7 +1470,7 @@
 					<details> <!-- Provide the ability to identify and choose third-party components to load -->
 						<summary id="third-party-preferences">Provide the ability to identify and choose third-party components to load</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties">Treat third parties the same as first parties</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <em>success criteria</em> within <a href="https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration">Give third-party sustainability impacts equal consideration</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Provide users with the optimum level of control over sustainability impacts by not just allowing them to identify and load third-party controls upon click but to also control third-party services, libraries, and tooling used by the product or service (even at load) via a preference panel where individual third-parties (which may be impactful) can be refused access.</p>
 						<p>This mechanism if using a commonly accepted scheme could be detected by a machine. If the preference is presented upon load and not set by default and if the user has the option of selecting individual services (one at a time), accepting all, and denying all, then it can be deemed that the functionality is working as expected (as long as third-party services obey that scheme).</p>
@@ -2532,7 +2532,7 @@
 					<details> <!-- Provide a publicly visible sustainability and/or ethical policy statement -->
 						<summary id="public-documents">Provide a publicly visible sustainability and/or ethical policy statement</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#have-an-ethical-and-sustainable-product-strategy">Have an ethical and sustainable product strategy</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions">Make responsible product decisions</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Ensure that the product or service in question has the documentation to back up any claims relating to both ethical policy decisions and sustainability both offline and digitally relating to its practices. This can include anything within the scope of PPP and provide coverage of compliance with relevant legislation, standards, and best practices.</p>
 						<p>Using heuristics, machine testing can identify key passages within the text (potentially by the headlines) to check for various sections that should be present within a sustainability statement or code of ethics policy document. In addition, it is critical that the document exists and be easily found so verify its location and check that where it is referenced in the document is appropriate.</p>
@@ -2559,7 +2559,7 @@
 					<details> <!-- Provide details of any beyond-the-scope sustainability features -->
 						<summary id="achievements-and-compliance">Provide details of any beyond-the-scope sustainability features</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#have-an-ethical-and-sustainable-product-strategy">Have an ethical and sustainable product strategy</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions">Make responsible product decisions</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Provide a mechanism within a sustainability statement to identify actions that a product or service may have undertaken that go beyond WSG to become sustainable. These may include work from other specifications, supplementary materials to WSG, or third-party tooling that has been created by the organization to improve sustainability.</p>
 						<p>Machine testability for such features would include identifying references to the documentation within a sustainability statement, also if tooling itself is aware of anything that is beyond the scope of WSG and feels it warrants inclusion for improving sustainability for the planet, people, and prosperity, this could also be identified within the tooling and calculated into the overall scoring metrics.</p>
@@ -2713,7 +2713,7 @@
 					<details> <!-- Check for any included disclosure reporting policies -->
 						<summary id="policies-and-practices">Check for any included disclosure reporting policies</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting">Support mandatory disclosures and reporting</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting">Ensure transparent sustainability reporting</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Provide a simple mechanism to identify what reporting scheme a business may operate under (such as GRI), or if they have any available guidance regarding disclosing and reporting sustainability outside of their sustainability statement. This may come under some publicly available policy documents, or it may require internal access to locate the data.</p>
 						<p>The important step in this process is to scan through the pages of the site to identify every policy page and flag any that relate to disclosures or reporting (that mention sustainability). These will be key references that if they do not have good information architecture could be hard for the user to find. If such policies exist, ensure they are referenced within the sustainability statement.</p>
@@ -2735,7 +2735,7 @@
 					<details> <!-- Include public facing carbon reports on an annual basis -->
 						<summary id="impact-reports">Include public facing carbon reports on an annual basis</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting">Support mandatory disclosures and reporting</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting">Ensure transparent sustainability reporting</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Ensure that policy decisions match up to regulatory and compliance targets for businesses and individuals aiming to become sustainable. By ensuring that you not only report your existing carbon emissions but also how you plan to reduce any remaining emissions (and be transparent with the public on this matter), you encourage trust in your brand.</p>
 						<p>For machine testability, these reports should be linked to from within the sustainability statement on your public-facing website, and if possible in an open format such as HTML (otherwise, an accessible PDF format should be used). Remember that such documents should be regularly maintained if new information that is important to your sustainability journey should come to light.</p>
@@ -2759,7 +2759,7 @@
 					<details> <!-- Check for any compliance related disclosure documentation -->
 						<summary id="disclosure-reporting">Check for any compliance related disclosure documentation</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting">Support mandatory disclosures and reporting</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting">Ensure transparent sustainability reporting</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Encourage transparency and visibility around the shift to sustainability for products and services. By actively seeking reports that have to be submitted for compliance reasons (and verifying the data if using an open standard), we can more easily monitor how well a business or individual is meeting their obligations and reaching any targets.</p>
 						<p>Because certain content within disclosure documentation may be confidential, internal access for tooling may be required if the organization in question is unwilling to provide a publicly visible anonymized version that will still offer the same useful public data (for those interested). If the data is available, this can be used within monitoring tools to track compliance checkpoints over time.</p>
@@ -2884,7 +2884,7 @@
 					<details> <!-- Provide a publicly visible and transparent supplier policy -->
 						<summary id="vetting-potential-partners">Provide a publicly visible and transparent supplier policy</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#provide-a-supplier-standards-of-practice-document">Provide a supplier standards of practice document</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#work-with-suppliers-to-improve-sustainability">Work with suppliers to improve sustainability</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Both increase transparency within an organization and to ensure that users and customers can see how suppliers and potential suppliers in the supply chain are vetted to ensure that they meet sustainable guidance set up by the organization. This can relate to the things purchased, or even the business and the way it operates.</p>
 						<p>Machine testing a supplier policy first requires detection that the policy exists in a public area of a website or application. Once detected, the list of suppliers can be gathered and unless the provider has already been validated by a verified third-party, conditions for testing can be identified and listed by the tool. If not, consider testing that supplier as a first-party against WSG (if a digital service is given), otherwise, test against other compliance targets.</p>
@@ -2909,7 +2909,7 @@
 					<details> <!-- Publicly list the sustainability impact of any partnerships -->
 						<summary id="informative-partner-promotion">Publicly list the sustainability impact of any partnerships</summary>	
 						<p><strong>Applicability</strong></p>
-						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#provide-a-supplier-standards-of-practice-document">Provide a supplier standards of practice document</a>.</p>
+						<p>This technique is <strong>Advisory</strong> to meet <a href="https://www.w3.org/TR/web-sustainability-guidelines/#work-with-suppliers-to-improve-sustainability">Work with suppliers to improve sustainability</a>.</p>
 						<p><strong>Description</strong></p>
 						<p>Provide a mechanism where members of the public who view a supplier policy document within your website can easily view the sustainability impact that working with each supplier will have on your product or service. This can be measured in many ways, but a detailed report of any benefits, issues, and solutions over time is helpful.</p>
 						<p>Identifying that a list of partners exists is key, if a list of partners exists then attempting to verify the impact of those services should first be found on the website itself. If the information is not found, flagging the issue and attempting to test the partners individually against WSG would be an ideal next step (in a similar fashion to competitor analysis) to identify problematic relationships.</p>

@@ -1,7 +1,7 @@
 {
 	"title": "Sustainable Tooling And Reporting (STAR)",
 	"edition": "Editor's Draft",
-	"lastModified": "2026-08-04",
+	"lastModified": "2026-12-01",
 	"category": [
 		{
 			"id": "1",
@@ -1301,7 +1301,7 @@
 				{
 					"id": "assess-and-reduce",
 					"title": "Determine and decision make upon third-party impacts",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Treat third parties the same as first parties](https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Give third-party sustainability impacts equal consideration](https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration).",
 					"description": [
 						{
 							"1": "First identify any third-party components within a website or application, then analyze that feature as if it were a first-party product or service (against WSG) for sustainability. If the product or service is determined to be highly impactful in a negative way, the third-party should be replaced or removed; otherwise, it can be optimized, or stay as-is.",
@@ -1332,7 +1332,7 @@
 				{
 					"id": "third-party-implementation",
 					"title": "Provide an import on interaction delay for third-party resources",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Treat third parties the same as first parties](https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Give third-party sustainability impacts equal consideration](https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration).",
 					"description": [
 						{
 							"1": "Provide a mechanism to delay third-party content from loading to the screen until the user has requested it. Because third-party content is sourced from outside the origin domain, the sustainability impacts of the third-party code are outside of the control of a project, and thus click-to-load delay screens using the import-on-interaction pattern is critical.",
@@ -1361,7 +1361,7 @@
 				{
 					"id": "self-hosting",
 					"title": "Ensure that content is delivered through the most sustainable pathway",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Treat third parties the same as first parties](https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Give third-party sustainability impacts equal consideration](https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration).",
 					"description": [
 						{
 							"1": "Identify the location of website content and determine the most suitable pathway for it to be consumed sustainably. With the rise in content being hosted on third-party blogging platforms, there is a risk of significant content loss if the platform disappears and therefore a need for self-hosting exists (especially to maintain control of sustainability impacts).",
@@ -1392,7 +1392,7 @@
 				{
 					"id": "third-party-preferences",
 					"title": "Provide the ability to identify and choose third-party components to load",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Treat third parties the same as first parties](https://www.w3.org/TR/web-sustainability-guidelines/#treat-third-parties-the-same-as-first-parties).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Give third-party sustainability impacts equal consideration](https://www.w3.org/TR/web-sustainability-guidelines/#give-third-party-sustainability-impacts-equal-consideration).",
 					"description": [
 						{
 							"1": "Provide users with the optimum level of control over sustainability impacts by not just allowing them to identify and load third-party controls upon click but to also control third-party services, libraries, and tooling used by the product or service (even at load) via a preference panel where individual third-parties (which may be impactful) can be refused access.",
@@ -2672,7 +2672,7 @@
 				{
 					"id": "public-documents",
 					"title": "Provide a publicly visible sustainability and/or ethical policy statement",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Have an ethical and sustainable product strategy](https://www.w3.org/TR/web-sustainability-guidelines/#have-an-ethical-and-sustainable-product-strategy).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Make responsible product decisions](https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions).",
 					"description": [
 						{
 							"1": "Ensure that the product or service in question has the documentation to back up any claims relating to both ethical policy decisions and sustainability both offline and digitally relating to its practices. This can include anything within the scope of PPP and provide coverage of compliance with relevant legislation, standards, and best practices.",
@@ -2705,7 +2705,7 @@
 				{
 					"id": "achievements-and-compliance",
 					"title": "Provide details of any beyond-the-scope sustainability features",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Have an ethical and sustainable product strategy](https://www.w3.org/TR/web-sustainability-guidelines/#have-an-ethical-and-sustainable-product-strategy).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Make responsible product decisions](https://www.w3.org/TR/web-sustainability-guidelines/#make-responsible-product-decisions).",
 					"description": [
 						{
 							"1": "Provide a mechanism within a sustainability statement to identify actions that a product or service may have undertaken that go beyond WSG to become sustainable. These may include work from other specifications, supplementary materials to WSG, or third-party tooling that has been created by the organization to improve sustainability.",
@@ -2883,7 +2883,7 @@
 				{
 					"id": "policies-and-practices",
 					"title": "Check for any included disclosure reporting policies",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Support mandatory disclosures and reporting](https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Ensure transparent sustainability reporting](https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting).",
 					"description": [
 						{
 							"1": "Provide a simple mechanism to identify what reporting scheme a business may operate under (such as GRI), or if they have any available guidance regarding disclosing and reporting sustainability outside of their sustainability statement. This may come under some publicly available policy documents, or it may require internal access to locate the data.",
@@ -2911,7 +2911,7 @@
 				{
 					"id": "impact-reports",
 					"title": "Include public facing carbon reports on an annual basis",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Support mandatory disclosures and reporting](https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Ensure transparent sustainability reporting](https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting).",
 					"description": [
 						{
 							"1": "Ensure that policy decisions match up to regulatory and compliance targets for businesses and individuals aiming to become sustainable. By ensuring that you not only report your existing carbon emissions but also how you plan to reduce any remaining emissions (and be transparent with the public on this matter), you encourage trust in your brand.",
@@ -2941,7 +2941,7 @@
 				{
 					"id": "disclosure-reporting",
 					"title": "Check for any compliance related disclosure documentation",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Support mandatory disclosures and reporting](https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Ensure transparent sustainability reporting](https://www.w3.org/TR/web-sustainability-guidelines/#ensure-transparent-sustainability-reporting).",
 					"description": [
 						{
 							"1": "Encourage transparency and visibility around the shift to sustainability for products and services. By actively seeking reports that have to be submitted for compliance reasons (and verifying the data if using an open standard), we can more easily monitor how well a business or individual is meeting their obligations and reaching any targets.",
@@ -3086,7 +3086,7 @@
 				{
 					"id": "vetting-potential-partners",
 					"title": "Provide a publicly visible and transparent supplier policy",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Provide a supplier standards of practice document](https://www.w3.org/TR/web-sustainability-guidelines/#provide-a-supplier-standards-of-practice-document).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Work with suppliers to improve sustainability](https://www.w3.org/TR/web-sustainability-guidelines/#work-with-suppliers-to-improve-sustainability).",
 					"description": [
 						{
 							"1": "Both increase transparency within an organization and to ensure that users and customers can see how suppliers and potential suppliers in the supply chain are vetted to ensure that they meet sustainable guidance set up by the organization. This can relate to the things purchased, or even the business and the way it operates.",
@@ -3117,7 +3117,7 @@
 				{
 					"id": "informative-partner-promotion",
 					"title": "Publicly list the sustainability impact of any partnerships",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Provide a supplier standards of practice document](https://www.w3.org/TR/web-sustainability-guidelines/#provide-a-supplier-standards-of-practice-document).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Work with suppliers to improve sustainability](https://www.w3.org/TR/web-sustainability-guidelines/#work-with-suppliers-to-improve-sustainability).",
 					"description": [
 						{
 							"1": "Provide a mechanism where members of the public who view a supplier policy document within your website can easily view the sustainability impact that working with each supplier will have on your product or service. This can be measured in many ways, but a detailed report of any benefits, issues, and solutions over time is helpful.",

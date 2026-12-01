@@ -857,7 +857,7 @@
 							]
 						},
 						{
-							"title": "Avoiding overburdening",
+							"title": "Avoid overburdening",
 							"description": "Limit the number and frequency of animations to reduce distraction, minimize resource use, and maintain expected device performance. Set a maximum number of replays or iterations.",
 							"resources": [
 								{
@@ -3215,7 +3215,7 @@
 				},
 				{
 					"id": "setup-necessary-error-pages-and-redirection-links",
-					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#setup-necessary-error-pages-and-redirection-links",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#set-up-necessary-error-pages-and-redirection-links",
 					"guideline": "Setup necessary error pages and redirection links",
 					"subheading": "Provide clear error handling and ensure broken links are either fixed or redirected to destinations to prevent navigation issues.",
 					"criteria": [
@@ -3759,7 +3759,7 @@
 				},
 				{
 					"id": "store-data-according-to-the-needs-of-your-users",
-					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-your-users",
+					"url": "https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-users",
 					"guideline": "Store data according to the needs of your users",
 					"subheading": "Regularly manage and reduce stored data (including content, logs, media, and downloads) using retention, compression, and lifecycle policies, while maintaining efficient access to long-term assets.",
 					"criteria": [

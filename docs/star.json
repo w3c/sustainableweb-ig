@@ -655,7 +655,7 @@
 					"testSuite": "https://w3c.github.io/sustainableweb-ig/docs/test-suite/media-management-and-use.html"
 				},
 				{
-					"id": "avoiding-overburdening",
+					"id": "avoid-overburdening",
 					"title": "Measure and respond to high-intensity animation usage",
 					"applicability": "This technique is **Advisory** to meet *success criteria* within [Ensure animation is proportionate and easy to control](https://www.w3.org/TR/web-sustainability-guidelines/#ensure-animation-is-proportionate-and-easy-to-control).",
 					"description": [
@@ -682,7 +682,7 @@
 							"expectedResults": "All checks above are true."
 						}
 					],
-					"testSuite": "https://w3c.github.io/sustainableweb-ig/docs/test-suite/avoiding-overburdening.html"
+					"testSuite": "https://w3c.github.io/sustainableweb-ig/docs/test-suite/avoid-overburdening.html"
 				},
 				{
 					"id": "control-animation",
@@ -2362,7 +2362,7 @@
 				{
 					"id": "error-pages",
 					"title": "Provide custom error pages to handle unexpected events",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Setup necessary error pages and redirection links](https://www.w3.org/TR/web-sustainability-guidelines/#setup-necessary-error-pages-and-redirection-links).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Setup necessary error pages and redirection links](https://www.w3.org/TR/web-sustainability-guidelines/#set-up-necessary-error-pages-and-redirection-links).",
 					"description": [
 						{
 							"1": "Provide a mechanism for if and when users land on a region of your website or application that either does not exist or appears to be broken. Such encounters can be disorientating and without useful signposting and interactions to get users out of such events, additional unnecessary page loads or support requests can occur leading to emissions.",
@@ -2394,7 +2394,7 @@
 				{
 					"id": "redirection",
 					"title": "Resolve all anchor references which trigger errors or redirects",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Setup necessary error pages and redirection links](https://www.w3.org/TR/web-sustainability-guidelines/#setup-necessary-error-pages-and-redirection-links).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Setup necessary error pages and redirection links](https://www.w3.org/TR/web-sustainability-guidelines/#set-up-necessary-error-pages-and-redirection-links).",
 					"description": [
 						{
 							"1": "Reduce the amount of wasted rendering effort on the part of users and users of a website or application by ensuring that products and services regularly and routinely check that all of the links within pages are correct and do not need to be updated. This can be a common issue amongst large sites or those with older content (as the material can be moved or disappear online), so links must be updated to reflect this).",
@@ -2604,7 +2604,7 @@
 				{
 					"id": "lifecycle-management",
 					"title": "Provide a review or expiration date on website content",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Store data according to the needs of your users](https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-your-users).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Store data according to the needs of your users](https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-users).",
 					"description": [
 						{
 							"1": "Provide a mechanism that ensures all content within a website or application gets regularly reviewed and if necessary refreshed, updated, or if it has reached the end-of-life, deleted or archived. As such, publicly providing a date when events will occur should offer an incentive for providers to action these labels (and users can note outdated content).",
@@ -2636,7 +2636,7 @@
 				{
 					"id": "optimized-logging",
 					"title": "Ensure that backup providers are classified as sustainable",
-					"applicability": "This technique is **Advisory** to meet *success criteria* within [Store data according to the needs of your users](https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-your-users).",
+					"applicability": "This technique is **Advisory** to meet *success criteria* within [Store data according to the needs of your users](https://www.w3.org/TR/web-sustainability-guidelines/#store-data-according-to-the-needs-of-users).",
 					"description": [
 						{
 							"1": "Ensure that any third-party backup service provider is examined for sustainability impacts. This will involve examining the impact they have simply in hosting your data, but also how sustainable their platform is, as well as their business. If their model meets any obligations laid out and aligns well against WSG, it may meet success criteria.",

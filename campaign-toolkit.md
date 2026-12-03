@@ -113,6 +113,7 @@
 [Bristol University](https://digitaldelivery.blogs.bristol.ac.uk/2024/06/06/digital-sustainability-why-is-it-important-and-what-are-we-doing/), 
 [Cantankerous Coder](https://www.cantankerouscoder.com/p/craft-code-is-up), 
 [CPSA](https://public.isaqb.org/curriculum-green/curriculum-green-en.html), 
+[Cloud Sustainability Watch](https://cloud.sustainability.watch), 
 [Darmstadt University of Applied Sciences](https://hci-trapp.h-da.io/hci-material/theory/intro/#beyond-user-centered-sustainable-ux), 
 Defra [[1](https://greenerservices.github.io/), [2](https://designnotes.blog.gov.uk/2023/12/21/developing-a-set-of-principles-for-the-design-and-delivery-of-greener-services/)], 
 [Digital Gene](https://www.thedigitalgene.co.uk/design-and-development), 

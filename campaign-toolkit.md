@@ -9,17 +9,23 @@
 - [Digital Sustainability Policy Guide](https://websitesustainability.com/policy/) - Web sustainability laws, standards, and guidelines.
 - [Ecograder](https://ecograder.com/) - Mightybytes implements WSG recommendations within their scanner.
 - [Ecolens](https://www.stefanvanbrummelen.nl/digital-sustainability-benchmark-tool) - Benchmark and improve a projects sustainability (mentions WSG).
+- [Grammage](https://getgrammage.com/en/audit/) - Scanning tool that implements WSG criteria.
+- Green Claude [[1](https://institut-du-numerique-responsable.github.io/green-claude/), [2](https://github.com/Institut-du-Numerique-Responsable/green-claude)] - Uses WSG as part of it's attempt to create a sustainable AI.
 - GreenSyncWeb [[1](https://greensyncweb.com/), [2](https://www.buddyworks.co.jp/greensyncweb.html), [3](https://www.buddyworks.co.jp/knowledge/gx-web/sustainable-web-design/), [4](https://www.buddyworks.co.jp/knowledge/low-carbon-web/sustainable-web-operation/), [5](https://www.buddyworks.co.jp/knowledge/low-carbon-web/a-rating-energy-saving-checklist/)] - This is a tool philosophically built around WSG's model.
 - James Chudley [[1](https://jameschudley.co.uk/2024/07/09/internet-zero/), [2](https://axiomatic-block-3be.notion.site/Decarbonise-your-user-journeys-15a0e84c56b280078f60c006a2e2c10e), [3](https://miro.com/app/board/uXjVI-fEeyU=/), [4](https://jameschudley.co.uk/2025/11/24/benchmark-your-web-sustainability-maturity/)] - WSG Checklist, Progress Tracker, & Maturity tool.
+- [Kaft Tech](https://www.kaftech.info/vera-first-look.html) - Review / Audit service that aligns with WSG.
 - Liip [[1](https://www.liip.ch/fr/blog/eco-conception-de-sites-web-a-liip), [2](https://www.liip.ch/en/blog/simultaneous-editing-easy-mode-with-hotwire)] - An internal tool built for their clients that includes WSG compliance.
 - Mike Gifford [[1](https://mgifford.github.io/wsg-priority/), [2](https://w3c-explorer.netlify.app/)] - He has created two WSG-based tools using the JSON API.
 - [Sustainable Web Design](https://sustainablewebdesign.org/guidelines/) - Implementation of the JSON API alongside other info.
 - [Sustainable Websites](https://sustainablewebsites.com/) - WSG audits, WSG aligned design system, and a scanner.
-- [Torchbox](https://torchbox.com/wagtail-cms-services/blog/shadowbox-automating-sustainability-audits/) - They have been working on tooling that is inspired by our specification.
+- Torchbox [[1](https://torchbox.com/wagtail-cms-services/blog/shadowbox-automating-sustainability-audits/), [2](https://wagtail.org/blog/vibing-towards-agentic-web-sustainability-audits/)] - They have been working on tooling that is inspired by our specification.
+- [Web Sustainability Guidelines Reading Group](https://zenn.dev/p/wsgj) - This group have been reviewing the WSG and taking lessons from it.
 - [Web Sustainability Index](https://websustainabilityindex.com/about) - Tooling for measurement that is based upon the WSGs.
-- [WSG Check](https://wsg-check.com/) - A lightweight, open source WSG scanner that can identify issues.
+- [Web Weight Toolkit](https://github.com/kiaruzza/web-weight-toolkit/blob/main/docs/en/guide/WSG.md) - Focuses on particular SC's and attempts to measure impact.
+- [WSG Check](https://wsg-check.com/) (See Also: [AI Transparency Card](https://treadlightly.ai/transparency/)) - A lightweight, open source WSG scanner that can identify issues.
 - [WSG Facts](https://wsg-facts.com/) - Statistics about the Sustainable Web Interest Group and WSG.
 - WSG-O-Matic [[1](https://wsg-o-matic.com/), [2](https://www.morganwebdev.org/posts/wsg-o-matic/)] - Provides a random guideline for you to tackle, one at a time.
+- [Websostenible](https://websostenible.com/en/about-us/) - This tool considers WSG factors in it's decision making.
 - [WSG Report and Statement Tool](https://websitesustainability.com/wsg-report/) - Creates reports equivalent to WCAG-EM tool.
 
 #### Outdated / Abandoned
@@ -74,6 +80,7 @@
 - Inclusive Practices Reflective Report [[Source](https://noreillypgcert.myblog.arts.ac.uk/author/22048768/)]
 - Kaltana: Formació en línia d'educació per una cultura de pau [[Source](https://openaccess.uoc.edu/items/3f103657-10d5-4271-bbbf-d00c1bc7f5a5), [Materials](https://openaccess.uoc.edu/items/3f103657-10d5-4271-bbbf-d00c1bc7f5a5)]
 - Kestävä ja vastuullinen verkkokauppa : huomioitavat tekijät suunnittelussa ja toteutuksessa [[Source](https://www.theseus.fi/items/e8675d25-60d6-46c7-9877-ebc56b5de68a)]
+- Lecture Notes in Informatics (LNI) - Proceedings (Series of the Gesellschaft für Informatik (GI)) [[Source](https://dl.gi.de/server/api/core/bitstreams/cd9225b9-1b93-4031-b19d-79069fd7da91/content#page=139)]
 - Making transparent, verifiable sustainability claims on the web with carbon.txt and DIST [[Source](https://arxiv.org/pdf/2609.13355#page=11)]
 - Navigating sustainability : Understanding user experience and credibility of sustainable web design [[Source](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1889055\&dswid=8495)]
 - Nessi. Appunti per l'ecosistema digitale dell'università [[Source](https://air.iuav.it/bitstream/11578/355570/1/NES_SIN_o1.pdf)]
@@ -96,6 +103,7 @@
 - Sustainable digital design - integrating environmental considerations in the digital design process [[Source](https://www.politesi.polimi.it/handle/10589/223062)]
 - Sustainable Web Design Guidelines [[Source](https://nva.sikt.no/registration/0198eef032c9-36b6f397-8739-4b93-92d6-15d056250d61)]
 - Teaching Energy Reduction in Interface Design by Heuristic Evaluation [[Source](https://dl.acm.org/doi/10.1145/3772363.3799283)]
+- Ten Years of Teaching Empirical Software Engineering in the context of Energy-efficient Software [[Source](https://arxiv.org/abs/2407.05689v1)]
 - Toward a Greener Web: A Systematic Literature Review of Sustainable Practices in Web Development [[Source](https://www.researchgate.net/publication/390864368_Toward_a_Greener_Web_A_Systematic_Literature_Review_of_Sustainable_Practices_in_Web_Development)]
 - Towards Sustainable Web Design: Incorporating Eco-Friendly Guidelines in UX [[Source](https://publications.hnu.de/5548/1/Abschlussarbeit_297781_Bennet_Mahler_01.pdf)]
 - Understanding and Mitigating Webpage Data Bloat: Causes and Preventive Measures [[Source](https://dl.acm.org/doi/abs/10.1145/3727200.3727216)]
@@ -110,12 +118,15 @@
 [Alfgundersen](https://alfgundersen.no/miljofyrtarn/), 
 [Alverdae](https://alverdae.com/en/services/sustainability/), 
 [Amandas Web](https://amandasweb.nl/het-web-kan-veel-groener/), 
+[Ambientea](https://www.ambientea.mx/sostenibilidad-digital), 
 [Bristol University](https://digitaldelivery.blogs.bristol.ac.uk/2024/06/06/digital-sustainability-why-is-it-important-and-what-are-we-doing/), 
+[British Noble](https://britishnoble.com/sustainability/), 
 [Cantankerous Coder](https://www.cantankerouscoder.com/p/craft-code-is-up), 
-[CPSA](https://public.isaqb.org/curriculum-green/curriculum-green-en.html), 
 [Cloud Sustainability Watch](https://cloud.sustainability.watch), 
+[CPSA](https://public.isaqb.org/curriculum-green/curriculum-green-en.html), 
 [Darmstadt University of Applied Sciences](https://hci-trapp.h-da.io/hci-material/theory/intro/#beyond-user-centered-sustainable-ux), 
 Defra [[1](https://greenerservices.github.io/), [2](https://designnotes.blog.gov.uk/2023/12/21/developing-a-set-of-principles-for-the-design-and-delivery-of-greener-services/)], 
+[Dialogue Theory](https://www.dialoguetheory.com/web-sustainability-statement), 
 [Digital Gene](https://www.thedigitalgene.co.uk/design-and-development), 
 [Dizparc](https://dizparc.se/hallbarhetsredogorelse), 
 [Ecologists Without Borders Association](https://digital.ocistimo.si/odtis-strani.html), 
@@ -124,20 +135,27 @@ Edinburgh University [[1](https://blogs.ed.ac.uk/website-communications/digital-
 [Esatto](https://esatto.se/en/sustainability-statement), 
 [Finder Design](https://www.finderdesign.com.ar/sustainability/), 
 [Forum One](https://www.forumone.com/insights/blog/creating-sustainable-digital-products/), 
+[Fran Aragón](https://www.franaragondev.com/sustainability), 
 [Green WebSpace](https://greenwebspace.com/webhosting-co2-rechner/), 
 [Groove Digital](https://www.groovedigital.agency/expertise/seo), 
 [Hasi](https://www.hasi.com/web-sustainability), 
+[HeatherStack](https://www.heatherstack.com/website-sustainability-audits/), 
+[Houstie](https://houstie.fi/en/responsibility/), 
 [Howlround](https://howlround.com/web-sustainability-guidelines-wsg), 
 [ILFU](https://ilfu.com/over-ilfu/duurzaamheid), 
+[Ineter](https://ineter.ro/sustenabilitate/), 
 [Interdato](https://interdato.com/servicios/), 
 [IT4Future](https://it4future.org/eco-conception), 
 [Jonathan Maillefaud](https://jonat.me/site/), 
+[KanriPress](https://kanripress.ne.jp/info/website-renewal-security-premium-maintenance), 
 [Kirkstall Art Trail](https://kirkstallarttrail.co.uk/environmental-sustainability-commitment/), 
 [Kojordan](https://www.kojordan.com/mission/), 
 [Kitofuyu](https://kitofuyu.jp/sustainability/), 
+[Laraboj](https://laraboj.ro/sustenabilitate/),
 Liip [[1](https://www.liip.ch/en/sustainability), [2](https://www.liip.ch/en/services/strategy/digital-responsibility)], 
 [LifeCenteredDesign](https://lifecentred.design/low-carbon-ux-design-course/#1759317421973-328a1b21-9948), 
 [Lime Soda](https://www.limesoda.com/leistungen/beratung-consulting/nachhaltiges-webdesign), 
+[The Lonely Pixel](https://www.thelonelypixel.co.uk/sustainable-web-designer/), 
 ManyFold [[1](https://manyfold.app/news/2024/07/12/wsg-assessment.html), [2](https://floppy.org.uk/)], 
 [Mightybytes](https://www.mightybytes.com/case-studies/sustainable-website-redesign/), 
 [NHS](https://service-manual.nhs.uk/standards-and-technology/service-standard-points/11-choose-the-right-tools-and-technology), 
@@ -147,6 +165,9 @@ Oynk [[1](https://oynk.co.uk/), [2](https://oynk.co.uk/sustainable-web-design/),
 [Phil Wornath](https://philwornath.com/services/sustainable-web),
 Pixel Fridge [[1](https://media.pixelfridge.digital/uploads/2024/07/sustainability_checklist_V1-PixelFridge.pdf), [2](https://res.cloudinary.com/pixelfridge/images/v1742307909/uploads/pixelfridge-sustainabilitychecklist/pixelfridge-sustainabilitychecklist.pdf?_i=AA)], 
 [Reaktiv](https://reaktiv.co/blog/sustainable-digital-agency-commitment/), 
+[Seung Jun](https://www.seungjun.co.kr/en/about/sustainability/), 
+Shinsei Studio [[1](https://shinseistudio.com/sustainable-web-design-agency/), [2](https://shinseistudio.com/ja/wordpress-keiryouka-green-hosting-2026/)], 
+[Slash Digitial](https://slash-digital.io/pledge/), 
 [Sober](https://soberstudio.dev/), 
 Studio 24 [[1](https://www.studio24.net/services/sustainability/), [2](https://www.studio24.net/blog/everyday-digital-sustainability/), [3](https://www.studio24.net/blog/the-future-of-wordpress/)], 
 [Supercool](https://supercooldesign.co.uk/articles/supercools-sustainability-action-plan-2025), 
@@ -160,6 +181,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 [Ulrike Uhlig](https://curlybracket.net/about.html), 
 [Umbraco](https://umbraco.com/blog/introducing-the-umbraco-sustainability-agent-profile/), 
 [University of Minnesota](https://umnlibraries.github.io/design-system/principles/sustainable.html), 
+[University of Tokyo Center for Integrative Research](https://hicari.ifi.u-tokyo.ac.jp/low-carbon-website-policy/), 
 [UnSchool of Disruptive Design](https://unschool.kit.com/posts/11-website-impacts-and-surprises), 
 [Valu](https://statement.fi/vastuullinen-ja-ilmastoystavallinen-sisallonhallinta-wordpressilla/), 
 [Wagtail](https://docs.wagtail.org/en/latest/advanced_topics/sustainability_considerations.html)
@@ -171,8 +193,11 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[24 Days In](https://24days.in/umbraco-cms/2023/green-code/), 
 	[24 Jours De Web](https://www.24joursdeweb.fr/2023/lecoconception-cest-les-autres/)
 - **A:**
+	[A2A Magazine](https://www.a2a.it/magazine/energia-per-il-tuo-business/ecommerce-sostenibile-packaging-resi-basso-impatto), 
+	[AArup](https://www.aarup.me/dictionary/web-sustainability-guidelines-wsg), 
 	[Abstrakt](https://weareabstrakt.com/insights/planet-saving-pixels), 
 	[Aburo](https://aburo.no/blogg/gronnere-raskere-nettside/), 
+	[Adnkronos](https://www.adnkronos.com/immediapress/quanto-inquina-un-sito-web-cosi-le-grandi-aziende-stanno-ripensando-il-proprio-digitale_17waEdklvaWsBzLBG3ZeXQ),
 	[Adresso](https://www.adesso.de/en/news/blog/green-coding-guidelines-for-the-development-of-sustainable-software-2.jsp), 
 	[Adrian Roselli](https://adrianroselli.com/2024/04/what-you-can-do-as-a-web-builder-on-earth-day.html), 
 	[Agnikii](https://agnikii.co.uk/sustainable-build/sustainable-web-design-best-practices/), 
@@ -198,8 +223,10 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Behnosh Najafi](https://medium.com/design-bootcamp/crafting-a-sustainable-future-the-role-of-designers-in-building-responsible-products-and-services-a14aaff4ea0e), 
 	[Bejamas](https://bejamas.com/insights/operations/sustainable-web-design-why-and-how-to-create-a-sustainable-website), 
 	[BenWeb](https://benweb.ca/conseils/eco-conception-web-arbre-plante/), 
+	[Betterworlds](https://betterworlds.now/handbook.html), 
 	[Big Mouth](https://bigmouthcreative.com/2026/09/15/your-website-is-hurting-the-planet-heres-how-to-fix-it/), 
 	[BitMAT Edizioni](https://www.bitmat.it/tecnologie/sostenibilita/web-sostenibile-come-ridurre-linquinamento-della-navigazione-online/), 
+	[Blueworld](https://www.blueworld.studio/en/insights/sustainable-web-design), 
 	[Blushush](https://www.blushush.co.uk/blogs/ux-design-trends-2026-what-leading-ux-design-agencies-are-doing-differently), 
 	[Booknet Canada](https://booknetcanada.ca/blog/2026/02/26/smuggling-green-and-inclusive-tech-past-the-gatekeepers/), 
 	[Brainiac Media](https://www.brainiacmedia.net/blogs/sustainable-web-design-principles-digital-success/), 
@@ -228,6 +255,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	Craft Code [[1](https://craft-code.dev/methods/make-it-sustainable), [2](https://craft-code.dev/glossary/w)], 
 	[Clever Age](https://www.clever-age.com/sortie-de-la-5eme-version-du-referentiel-decoconception-du-collectif-green-it/), 
 	[Creatop](https://www.creatop.com.tw/blog-detail/what-is-wsg), 
+	[CreaHive](https://www.creahive.com/guides/website-sustainability/), 
 	[CSS In Real Life](https://css-irl.info/introducing-the-web-sustainability-guidelines/), 
 	[Culture Hive](https://www.culturehive.co.uk/resources/digital-sustainability-most-frequently-asked-questions/), 
 	[Customer Science](https://customerscience.com.au/uncategorized/low-carbon-journey-patterns/)
@@ -247,32 +275,40 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 - **E:**
 	[EBM](https://ebmsolution.com/en/ecorner/2025/sustainable-web-design.html), 
 	[Eco Leads](https://www.ecoleads-seo.de/blog-details/die-zukunft-der-nachhaltigkeit-im-b2b-online-marketing), 
+	[Eco Web Designs](https://ecowebdesigns.com/eco-web-design/), 
 	[EcoWebLab](https://biz4sis.com/ecoweblab-artykul-ekspercki-beata-karpinska/), 
 	[Ekino](https://www.ekino.fr/publications/vers-un-numerique-durable-progres-et-sobriete/), 
 	[Electro Strategy](https://www.electro-strategy.co/articles/links), 
 	The Ethical Agency [[1](https://ethical-agency.com/sustainable-website-optimization-reducing-digital-carbon-footprints-in-2026/), [2](https://ethical-agency.com/website-carbon-footprint-the-strategic-guide-for-sustainable-brands-in-2026/)], 
+	[Ethical.net](https://ethical.net/resources/web-sustainability-guidelines/), 
+	[Explainers.dev](https://explainers.dev/reference-guides/web-design-principles.html), 
 	[Extra Mile Digital](https://www.extramiledigital.com/news/web-sustainability-guidelines-what-they-mean-for-your-b2b-website/)
 - **F:**
 	Fastly [[1](https://www.fastly.com/blog/5-tips-for-creating-speedier-more-sustainable-websites-with-fastly), [2](https://www.fastly.com/blog/tips-for-developers-for-using-sustainability-dashboard)], 
 	[FelixOnline](https://felixonline.co.uk/articles/sustainability-in-a-digital-world/), 
 	Fershad Irani [[1](https://fershad.com/notes/what-is-the-goal-wsg/), [2](https://fershad.com/notes/organising-wsg/), [3](https://fershad.com/writing/wsg-impact-framework/), [4](https://fershad.com/writing/nobody-cares/)], 
 	[Fiona MacNeill](https://macknowlogist.co.uk/blog/2026/01/sustainableworkshop/), 
+	[Fluffless](https://fluffless.dev/en/faq/), 
 	[From Bytes To Trees](https://techdivision-gmbh.medium.com/from-bytes-to-trees-how-web-performance-contributes-to-sustainability-4a5ead4d0f71)
 - **G:**
 	[GitHub](https://github.blog/news-insights/policy-news-and-insights/the-future-of-ai-powered-software-optimization-and-how-it-can-help-your-team/), 
 	[Google](https://docs.cloud.google.com/architecture/framework/sustainability/industry-guidelines), 
+	[Green AI Guide](https://greenai.guide/practice/choose-the-right-model/), 
 	[Green Coding Roadmap](https://roadmap.sh/r/green-coding), 
 	[Green Compute UK](https://greencompute.uk/Measurement/Web), 
+	[Green Web Designers](https://greenwebdesigners.com/green-web-design/), 
 	Greenspector [[1](https://blog.greenspector.com/publication-des-web-sustainability-guidelines-du-w3c/), [2](https://blog.greenspector.com/en/12-reasons-not-to-eco-design-a-digital-service/), [3](https://greenspectorstudio.atlassian.net/wiki/spaces/DPP/pages/779321361/Understand+over+consumption+causes)], 
 	Grip On Minds [[1](https://griponminds.jp/blog/web-sustainability-guidelines/), [2](https://griponminds.jp/blog/get-started-with-web-sustainability-02/)], 
 	[GrowBetter](https://www.growbetter.agency/el-estandar-para-sitios-web-sostenibles/), 
 	[GSF](https://greensoftware.foundation/articles/revisiting-green-software-from-silicon-to-screen/), 
+	[Gunenc Dijital](https://www.gunencdijital.com/blog/surdurulebilir-web-tasarim-nedir-2026da-daha-hafif-daha-hizli-siteler), 
 	GWF [[1](https://www.thegreenwebfoundation.org/news/creating-a-standard-for-measuring-software-carbon-intensity-for-the-web/), [2](https://www.thegreenwebfoundation.org/news/an-update-on-sci-for-web-a-new-standard-for-measuring-software-carbon-intensity-for-the-web/), [3](https://www.thegreenwebfoundation.org/news/a-july-sci-for-web-update-defining-a-new-standard-for-carbon-measurement-in-web-applications/)]
 - **H:**
 	[Habr](https://habr.com/ru/companies/sberbank/articles/1003044/), 
 	[HackMD](https://hackmd.io/@h8Wc2RnARLypUKWR8Znxig/SJFarDP8p), 
 	[Harvey Banham](https://harveybanham.com/writing/why-you-should-choose-composable-architecture), 
 	[HdK](https://wearehdk.com/insights/from-zero-to-hero-how-we-improved-our-website-carbon-rating-from-a-d-to-an-a/), 
+	[Health Software Common Practices](https://healthtechpractices.org/en/referentiels/), 
 	[Heise](https://www.heise.de/hintergrund/UX-Design-als-Muellmaschine-Die-versteckten-Kosten-digitaler-Reibungslosigkeit-11311079.html), 
 	Hidde de Vries [[1](https://hidde.blog/ai-greener-choices/), [2](https://hidde.blog/ai-sustainability-reporting/), [3](https://hidde.blog/tpac-2025/)], 
 	[Hion](https://www.hiondigital.com/en/blog/why-2026-is-the-perfect-year-to-renew-your-web-service/), 
@@ -292,6 +328,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Informatik Aktuell](https://www.informatik-aktuell.de/management-und-recht/digitalisierung/green-software-development-in-der-praxis.html), 
 	[Intention](https://byintention.co/sustainable-design/), 
 	[Internet Society](https://www.internetsociety.org/blog/2024/04/the-internet-and-climate-change/), 
+	[Inverval](https://www.interval.cz/clanky/green-hosting-jak-snizit-energetickou-narocnost-provozu-webu/), 
 	[Invoke Media](https://invokemedia.co.uk/sustainable-website-design-choices-that-improve-speed-and-user-experience), 
 	[ISSOH](https://www.issoh.co.jp/column/details/7755/), 
 	[IT At Market](https://atmarkit.itmedia.co.jp/ait/articles/2411/12/news098.html), 
@@ -321,6 +358,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Light bulb](https://www.lightbulbwebdesign.co.uk/website-design-blog/entry/expert-web-design-strategies-for-digital-sustainability), 
 	[Lightly Salted](https://lightlysalted.agency/sustainable-web-design-2026-guide-uk/), 
 	[Lisa Vorobeva](https://uxdesign.cc/content-design-practices-for-sustainable-communication-in-tech-cbfc679be0cc), 
+	[LKS Advertising](https://www.lks-webdesign.de/magazin/webdesign-trends-2027-was-unternehmen-wissen-sollten/), 
 	loftwork [[1](https://loftwork.com/jp/project/nsri-sustainable-web), [2](https://loftwork.com/jp/finding/energy_design_01)], 
 	[London Ruby Users Group](https://lrug.org/meetings/2025/june/), 
 	[Louisa Henry](https://anyjobcanbeaclimatejob.substack.com/p/stop-selling-sustainability-to-your), 
@@ -334,11 +372,14 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Mayli Munkebye](https://blogg.sikt.no/workshop-beslutningstreet-for-b%C3%A6rekraftig-produktutvilking-e72ef2844674), 
 	[MDN](https://developer.mozilla.org/en-US/blog/introduction-to-web-sustainability/), 
 	Mightybytes [[1](https://www.mightybytes.com/insights/web-sustainability-guidelines/), [2](https://www.mightybytes.com/insights/sustainable-web-design/), [3](https://www.mightybytes.com/insights/how-to-find-an-ethical-marketing-agency/)], 
+	[Memedir](https://www.memedia.de/blog/sustainable-webdesign-oder-die-gruene-website/), 
+	[Michelle Milewski](https://michellemilewski.com/521coursework/sustainable-by-design-reducing-the-environmental-cost-of-being-online/), 
 	[Mike Gifford](https://blog.civicactions.com/advancing-the-open-web-irl-global-standards-at-w3c-tpac-2025-d39f8f7c8408), 
 	[Minimal Carbon](https://minimalcarbon.net/links/), 
 	Mitsue-Links [[1](https://www.mitsue.co.jp/knowledge/blog/frontend/202309/11_1031.html), [2](https://www.mitsue.co.jp/seminar/wsg.html)], 
 	Morgan Murrah [[1](https://www.morganwebdev.org/posts/wsg/), [2](https://www.morganwebdev.org/posts/people-planet-prosperity/)], 
-	[Munkun](https://munkun.com/blog/reverdecer-internet/)
+	[Munkun](https://munkun.com/blog/reverdecer-internet/), 
+	[Mud](https://ournameismud.co.uk/articles/top-10-web-design-development-trends)
 - **N:**
 	[NameOcean](https://nameocean.net/article/building-a-greener-web-why-sustainability-guidelines-matter-for-your-next-project/), 
 	[National Library of Finland](https://urn.fi/URN:NBN:fi-fe20231218155445), 
@@ -348,6 +389,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Niixer](https://niixer.com/index.php/2026/02/12/redes-cdn-el-futuro-de-la-entrega-de-contenido/), 
 	[Nonprofit Website Insider](https://nonprofitwebsiteinsider.com/your-website-has-a-carbon-footprint/)
 - **O:**
+	[OBC](https://obcstudio.com/blog/sustainable-web-design-guidelines), 
 	[OldSchoolSEO](https://old-school-seo.de/magazin/w3c-web-sustainability-guidelines-implementierung), 
 	[Open Door Digital](https://opendoordigital.dev/blog/web-sustainability-guidelines), 
 	[Orange](https://a11y-guidelines.orange.com/en/articles/watch-august-september-2023/), 
@@ -360,12 +402,18 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Piet Zwart Institute](https://pzwiki.wdka.nl/mediadesign/Small-files), 
 	[Pixelart](https://www.pixelart-agency.com/en/trending/translate-to-english-green-web/), 
 	[Plan A](https://plana.earth/academy/it-decarbonisation-sustainable-engineering), 
+	[Priority Pixels](https://prioritypixels.co.uk/news/what-is-world-usability-day-and-why-does-it-matter-2026/), 
+	[Prix Site Web](https://prix-site-web.fr/budget-site-vitrine/ecoconception-web-site-vitrine-rgesn/), 
+	[Public Design Atlas](https://designatlas.org/en/disciplines/sustainable-design/sustainable-web-design/), 
 	[The Public Good](https://www.the-public-good.com/web-development/sustainable-reporting-and-tooling)
 - **R:**
 	[Radical Web Design](https://radicalwebdesign.co.uk/blog/what-is-sustainable-web-design/), 
 	[Rebecca Cottrell](https://quietsignals.co.uk/2025/08/10/press-a-button-to-evaporate-potable-water.html), 
-	Remy Marrone [[1](https://remymarrone.fr/revu-corrige-numerique-responsable/), [2](https://numeriqueresponsable.org/revue-de-presse/revu-corrige.php?rc=23-9-37-revue-traces-de-nr--de)], 
+	[Regular](https://regular.se/glossary/sustainable-web-design), 
 	[Reindeer](https://tech.reyndeer.com/articles/building-sustainable-websites/), 
+	Remy Marrone [[1](https://remymarrone.fr/revu-corrige-numerique-responsable/), [2](https://numeriqueresponsable.org/revue-de-presse/revu-corrige.php?rc=23-9-37-revue-traces-de-nr--de)], 
+	[Renow](https://renow.no/baerekraftig-nettside), 
+	[Revue 88](https://revue88.com/2026/11/21/vers-un-web-plus-responsable-mythe-ou-vraie-transition/), 
 	[Rickety Roo](https://ricketyroo.com/blog/sustainable-web-design/), 
 	[RinenWeb](https://www.rinenweb.eu/blog/viosimi-anaptyksi-istotopon-kai-efarmogon-kai-pos-na-tin-petyxeis), 
 	[Root](https://rootwebdesign.studio/beneath-the-surface/7-celebrating-progress-in-the-sustainable-web-design-community/), 
@@ -380,6 +428,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[SillyGoose](https://sillygoose.co/the-post-hype-web/), 
 	[Site Moderne](https://site-moderne.fr/blog/article_eco_conception.html), 
 	[SIMBIOS](https://simbios.fr/ressources/referentiels), 
+	[Site Now](https://site-now.app/website-design-trends/), 
 	[SJones](https://sjones.digital/the-need-for-website-sustainability/), 
 	[Smashing Magazine](https://www.smashingmagazine.com/2025/09/how-minimize-environmental-impact-website/), 
 	[SocialBaddie](https://socialbaddie.com/lab-notes/web-dev/web-development-ideas/), 
@@ -393,10 +442,13 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Studio Seventeen](https://www.studioseventeen.co.uk/how-to-incorporate-wsg-1-0-into-your-companys-digital-brand/), 
 	[Sustainable.dev](https://the-sustainable.dev/w3c-introduces-the-first-draft-of-the-web-sustainability-guidelines/), 
 	[Sustainable Solarpunk](https://sustainable-solarpunk.netlify.app/), 
+	[Sustainable Web Development](https://sustainablewebdevelopment.com/start-here/), 
 	[SustyWeb CG](https://www.w3.org/community/sustyweb/2023/09/07/web-sustainability-guidelines/), 
 	SUX Network [[1](https://suxnetwork.notion.site/SUX-Network-Resource-Collection-36fe841f898b4fe9a8f37b6636852c49), [2](https://sustainableuxnetwork.com/the-11-principles-of-sustainable-ux)], 
+	[Syroop](https://syroop.com/e-commerce/ottimizzazione-performance-e-commerce/), 
 	[Systemstree](https://systemstree.net/2026/07/26/operationalizing-regenerative/)
 - **T:**
+	[Tanea](https://tanea.io/articles/quels-sont-les-standards-de-qualite-web/), 
 	[Tamar Solutions](https://www.tamarsolutions.co.uk/sustainablewebsites/), 
 	[TEB](https://www.theenvironmentalblog.org/2026/03/reducing-creative-waste-in-business/), 
 	[Tech Division](https://techdivision-gmbh.medium.com/from-bytes-to-trees-how-web-performance-contributes-to-sustainability-4a5ead4d0f71), 
@@ -404,12 +456,14 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Tetralogic](https://tetralogical.com/blog/2025/09/01/why-inclusive-products-are-green-products/), 
 	[Thibaud Colas](https://thib.me/categories/#wsg), 
 	[Tomasz Jakut](https://gwd.comandeer.pl/zrownowazony-rozwoj/), 
-	Tollwerk [[1](https://tollwerk.de/blog/web-sustainability-guidelines-wsg), [2](https://tollwerk.de/blog/digitaler-produktpass-fuer-das-web)]
+	Tollwerk [[1](https://tollwerk.de/blog/web-sustainability-guidelines-wsg), [2](https://tollwerk.de/blog/digitaler-produktpass-fuer-das-web)], 
+	[Twin Transformation](https://twintransformation.fr/en/csr-solutions-directory/)
 - **U:**
 	[Unified Projects](https://unifiedprojects.co.uk/insights/sustainable-hosting), 
 	[UX Bulletin](https://www.ux-bulletin.com/sustainable-ux-design-carbon-footprint/), 
 	[UX Collective](https://uxdesign.cc/w3c-releases-draft-sustainability-guidelines-for-ux-3cb6e347cdc8), 
-	[UX Design Institute](http://www.uxmi.org/index-60.html)
+	[UX Design Institute](http://www.uxmi.org/index-60.html), 
+	UX Norge [[1](https://uxnorge.no/design-og-ki-pa-tdc-2026/), [2](https://uxnorge.no/sjekkliste-for-et-mer-baerekraftig-designsystem/)]
 - **V:**
 	[ValTech](https://www.valtech.com/en-gb/blog/pioneering-sustainability-with-the-procurement-act-2023/), 
 	[Velociwebtor](https://www.kojordan.com/blog/the-perks-of-implementing-dark-mode/), 
@@ -418,12 +472,14 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Vived](https://vived.io/is-there-a-greenest-jvm-spoiler-as-usual-it-depends-jvm-weekly-vol-170/), 
 	[Vivian Voss](https://vivianvoss.net/blog/why-we-render-everything-in-the-browser)
 - **W:**
-	W3C [[1](https://www.w3.org/blog/2023/introducing-web-sustainability-guidelines/), [2](https://www.w3.org/news/2025/web-sustainability-guidelines-wsg-becomes-a-first-public-draft-note/), [3](https://www.w3.org/blog/2024/sustainable-web-interest-group-is-formed/), [4](https://www.w3.org/blog/2026/a-compilation-of-w3c-in-japans-30th-anniversary-events/), [5](https://www.w3.org/news/2026/group-note-draft-web-sustainability-guidelines-wsg-impact-ratings/), [6](https://www.w3.org/blog/2026/2026-climate-weeks-w3c-and-web-sustainability/), [7](https://www.w3.org/blog/2026/2026-climate-weeks-w3c-and-web-sustainability/), [8](https://www.w3.org/blog/2026/w3c-newsletter-september-2026/)], 
+	W3C [[1](https://www.w3.org/blog/2023/introducing-web-sustainability-guidelines/), [2](https://www.w3.org/news/2025/web-sustainability-guidelines-wsg-becomes-a-first-public-draft-note/), [3](https://www.w3.org/blog/2024/sustainable-web-interest-group-is-formed/), [4](https://www.w3.org/blog/2026/a-compilation-of-w3c-in-japans-30th-anniversary-events/), [5](https://www.w3.org/news/2026/group-note-draft-web-sustainability-guidelines-wsg-impact-ratings/), [6](https://www.w3.org/blog/2026/2026-climate-weeks-w3c-and-web-sustainability/), [7](https://www.w3.org/blog/2026/2026-climate-weeks-w3c-and-web-sustainability/), [8](https://www.w3.org/blog/2026/w3c-newsletter-september-2026/), [8](https://www.w3.org/blog/2026/w3c-newsletter-september-2026/), [9](https://www.w3.org/mission/sustainability/)], 
 	[Waveland Web](https://wavelandweb.com/blog/normalizing-web-sustainability/), 
 	[What If](https://whatifdesign.co/feeds/blog/carbon-neutral-website-design), 
 	[We Made This](https://wemadethis.co.uk/blog/2024/01/sustainable-graphic-design/), 
+	[Web Design Green](https://webdesign.green/learn/web-sustainability-guidelines/), 
 	[Web Performance Calendar](https://calendar.perfplanet.com/2023/why-web-perf-tools-should-be-reporting-website-carbon-emissions/), 
 	[Webiano Digital](https://webiano.digital/a-website-only-works-when-content-code-design-infrastructure-and-marketing-work-together/), 
+	[Websostenible](https://websostenible.com/en/what-is-a-sustainable-website/), 
 	[WebPerf](https://webperf.se/articles/testa-hallbarhet/), 
 	[Website Planet](https://www.websiteplanet.com/blog/piano-d-interview/), 
 	[WebTan Forum](https://webtan.impress.co.jp/e/2025/04/11/48845), 
@@ -456,6 +512,7 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 - [Curiously Green](https://www.wholegraindigital.com/curiously-green/issue-46/)
 - [Cybozu Frontend Weekly](https://zenn.dev/cybozu_frontend/articles/frontend_weekly_20230926#introducing-web-sustainability-guidelines) (_Japanese_)
 - [Designers Ethiques](https://designersethiques.org/en)
+- [Digital Carbon Online](https://www.digitalcarbon.online/something-interesting-happened-last-month-2/)
 - Frontend Focus ([1](https://frontendfoc.us/issues/609), [2](https://frontendfoc.us/issues/694))
 - [Fullstack Bulletin](https://fullstackbulletin.com/archive/2023-09-25-324-free-for-developers/)
 - [Green IO](https://newsletter.greenio.tech/archive/green-io-newsletter-october-2025/)
@@ -530,6 +587,8 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	07/06/25 (_Hidde de Vries_**)**
 - **DrupalCon** (Rotterdam)\
 	[Web Sustainability Guidelines and digital sustainability](https://events.drupal.org/rotterdam2026/session/web-sustainability-guidelines-and-digital-sustainability) - Emma Horrell
+- **ffConf** (Brighton)\
+	[The future of the web is green](https://noti.st/hdv/WdHRlW/the-future-of-the-web-is-green) -  Hidde de Vries
 - **Green IO Conference** (London)\
 	19/09/24 (_Alexander Dawson_) - Notes: [[1](https://css-irl.info/notes-from-green-io-conference/)], [[2](https://www.linkedin.com/pulse/what-green-digital-leaders-saying-takeaways-from-io-conference-pugh-yhmde/)], [[3](https://climateaction.tech/blog/climateaction-tech-joins-green-io-london-at-the-apidays-conference/)]\
 	[2026](https://adm.greenio.tech/UPLOADS/CONFERENCES/22/SESSIONS/ses-523.pdf) - Mentioned by Fiona MacNeill
@@ -563,6 +622,8 @@ Team UX [[1](https://www.team-ux.com/demarche-eco-conception/), [2](https://loww
 	[Achieving Digital Sustainability](https://drive.google.com/file/d/1pM4coKE_CB_A2naqSvOY0HniPfrqLiEC/view) (_Alexander Dawson_)
 - **Roundtable discussion at API Days Paris** (_8th December 2023_)\
 	Sustainability track called [Green I/O Conference](https://greenio.tech/conferences) (_Anne Faubry_)
+- **SeaGL** (Morgan)\
+	[Chasing perfection: websites that pass all the tests](https://www.youtube.com/watch?v=PaIOFjLQqEY)
 - **Transformational Design Meet-up** (UK)
 	_24 April 2026_ [Transformational Design](https://www.transformuk.com/our-thinking/insights/transformational-design-meet-up-our-key-takeaways/)
 - **USICA** (UK)\

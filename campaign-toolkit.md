@@ -15,7 +15,7 @@
 - James Chudley [[1](https://jameschudley.co.uk/2024/07/09/internet-zero/), [2](https://axiomatic-block-3be.notion.site/Decarbonise-your-user-journeys-15a0e84c56b280078f60c006a2e2c10e), [3](https://miro.com/app/board/uXjVI-fEeyU=/), [4](https://jameschudley.co.uk/2025/11/24/benchmark-your-web-sustainability-maturity/)] - WSG Checklist, Progress Tracker, & Maturity tool.
 - [Kaft Tech](https://www.kaftech.info/vera-first-look.html) - Review / Audit service that aligns with WSG.
 - Liip [[1](https://www.liip.ch/fr/blog/eco-conception-de-sites-web-a-liip), [2](https://www.liip.ch/en/blog/simultaneous-editing-easy-mode-with-hotwire)] - An internal tool built for their clients that includes WSG compliance.
-- Mike Gifford [[1](https://mgifford.github.io/wsg-priority/), [2](https://w3c-explorer.netlify.app/)] - He has created two WSG-based tools using the JSON API.
+- [Mike Gifford](https://mgifford.github.io/wsg-priority/) - He has created this WSG-based tool using the JSON API.
 - [Sustainable Web Design](https://sustainablewebdesign.org/guidelines/) - Implementation of the JSON API alongside other info.
 - [Sustainable Websites](https://sustainablewebsites.com/) - WSG audits, WSG aligned design system, and a scanner.
 - Torchbox [[1](https://torchbox.com/wagtail-cms-services/blog/shadowbox-automating-sustainability-audits/), [2](https://wagtail.org/blog/vibing-towards-agentic-web-sustainability-audits/)] - They have been working on tooling that is inspired by our specification.
@@ -30,6 +30,7 @@
 
 #### Outdated / Abandoned
 
+- [Adam Newman](https://w3c-explorer.netlify.app/) - Created this demo to filter and sort the WSG based upon the WSG-IR materials.
 - [eslint-plugin-sustainable](https://npm.io/package/eslint-plugin-sustainable) - An abandoned attempt to include WSG within ESLint tooling.
 - [Screen Span](https://screenspan.net/wsg) - A now broken experiment, it loaded guidelines from our JSON API.
 - [StratML](https://stratml.us/docs/WSG.xml) - Implementation of our specification in an open XML format for researchers.

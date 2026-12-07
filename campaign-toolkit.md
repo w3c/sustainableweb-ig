@@ -15,7 +15,6 @@
 - James Chudley [[1](https://jameschudley.co.uk/2024/07/09/internet-zero/), [2](https://axiomatic-block-3be.notion.site/Decarbonise-your-user-journeys-15a0e84c56b280078f60c006a2e2c10e), [3](https://miro.com/app/board/uXjVI-fEeyU=/), [4](https://jameschudley.co.uk/2025/11/24/benchmark-your-web-sustainability-maturity/)] - WSG Checklist, Progress Tracker, & Maturity tool.
 - [Kaft Tech](https://www.kaftech.info/vera-first-look.html) - Review / Audit service that aligns with WSG.
 - Liip [[1](https://www.liip.ch/fr/blog/eco-conception-de-sites-web-a-liip), [2](https://www.liip.ch/en/blog/simultaneous-editing-easy-mode-with-hotwire)] - An internal tool built for their clients that includes WSG compliance.
-- [Mike Gifford](https://mgifford.github.io/wsg-priority/) - He has created this WSG-based tool using the JSON API.
 - [Sustainable Web Design](https://sustainablewebdesign.org/guidelines/) - Implementation of the JSON API alongside other info.
 - [Sustainable Websites](https://sustainablewebsites.com/) - WSG audits, WSG aligned design system, and a scanner.
 - Torchbox [[1](https://torchbox.com/wagtail-cms-services/blog/shadowbox-automating-sustainability-audits/), [2](https://wagtail.org/blog/vibing-towards-agentic-web-sustainability-audits/)] - They have been working on tooling that is inspired by our specification.
@@ -24,19 +23,20 @@
 - [Web Weight Toolkit](https://github.com/kiaruzza/web-weight-toolkit/blob/main/docs/en/guide/WSG.md) - Focuses on particular SC's and attempts to measure impact.
 - [WSG Check](https://wsg-check.com/) (See Also: [AI Transparency Card](https://treadlightly.ai/transparency/)) - A lightweight, open source WSG scanner that can identify issues.
 - [WSG Facts](https://wsg-facts.com/) - Statistics about the Sustainable Web Interest Group and WSG.
+- [WSG Priority](https://mgifford.github.io/wsg-priority/) - Mike has created this WSG-based tool using the JSON API.
 - WSG-O-Matic [[1](https://wsg-o-matic.com/), [2](https://www.morganwebdev.org/posts/wsg-o-matic/)] - Provides a random guideline for you to tackle, one at a time.
 - [Websostenible](https://websostenible.com/en/about-us/) - This tool considers WSG factors in it's decision making.
 - [WSG Report and Statement Tool](https://websitesustainability.com/wsg-report/) - Creates reports equivalent to WCAG-EM tool.
 
 #### Outdated / Abandoned
 
-- [Adam Newman](https://w3c-explorer.netlify.app/) - Created this demo to filter and sort the WSG based upon the WSG-IR materials.
 - [eslint-plugin-sustainable](https://npm.io/package/eslint-plugin-sustainable) - An abandoned attempt to include WSG within ESLint tooling.
 - [Screen Span](https://screenspan.net/wsg) - A now broken experiment, it loaded guidelines from our JSON API.
 - [StratML](https://stratml.us/docs/WSG.xml) - Implementation of our specification in an open XML format for researchers.
 - [Web Sustainability 4 U](https://websustainability.io/) - A great lightweight, searchable implementation of WSGs.
 - [Web Sustainability Guidelines](https://www.websustainabilityguidelines.com/) - Another implementation of our work in practice.
 - [Web Sustainability Guidelines Checklist](https://vanderlanthio.notion.site/Sustainable-Web-Checklist-32d3d3a626534c58bf99ca04b2573f73) - Nick of LowwwImpact created this tool!
+- [WSG Explorer](https://w3c-explorer.netlify.app/) - Adam created this demo to filter and sort the WSG based upon the WSG-IR materials.
 
 ## Books, Reports, etc
 

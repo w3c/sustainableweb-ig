@@ -7,7 +7,7 @@
         "budget": 2000
       },
       {
-        "metric": "max-potential-fid",
+        "metric": "interaction-to-next-paint",
         "budget": 100
       },
       {
